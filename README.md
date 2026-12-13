@@ -26,9 +26,17 @@ Tras completar las lecciones, la primera noche y una ampliación del laboratorio
 
 En PC usa WASD para moverte, Shift para correr, Q para el impulso, Espacio para saltar y E para interactuar. M abre Mochila, N abre Misiones y L abre el Libro. En teléfono, usa los controles táctiles en horizontal. Si un rover se atasca, recupéralo desde Vehículos.
 
-## Vistazo al desarrollo
+## Reconstruir el Coahuilaceratops
 
-La copia de desarrollo contiene el huevo fosilizado de C2b y la reconstrucción del Coahuilaceratops en el Recinto del Alto de D1. La prueba privada registrada es la v87.
+Reúne las seis piezas y pulsa Ir al recinto en Misiones. Usa Reconstruir en la consola del Alto. El huevo fosilizado es un hallazgo opcional.
+
+## Salud y alimentación
+
+En el Libro de campo, abre Dinosaurios y elige un grupo para consultar salud, saciedad y comportamiento. Da la ración carnívora al raptor en el comedero de C-1 y el forraje al Coahuilaceratops en el Recinto del Alto. Si la saciedad cae por debajo del 30 %, tienes cinco minutos de juego antes de que pierda salud. A partir del 50 % de saciedad empieza a recuperarse.
+
+## Prueba privada v95
+
+La prueba privada v95 incluye el huevo fosilizado, la reconstrucción del Coahuilaceratops, el cuidado de ambos ejemplares y las reacciones diurnas. El Libro permite filtrar por grupo y la Mochila distingue cada pieza por su silueta.
 
 [Atlas y galería](https://github.com/JosephAntonyDev/Atlas_ValleHelix) · [Experiencia en Roblox](https://www.roblox.com/games/107399698941029)
 
