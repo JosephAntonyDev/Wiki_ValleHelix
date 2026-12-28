@@ -187,3 +187,25 @@
     flex: 1 1 0;
   }
 }
+:root{--helix-bg:#081b20;--helix-panel:#102d32;--helix-deep:#061619;--helix-line:#315156;--helix-accent:#74e2cc;--helix-gold:#ffbf54;--helix-ink:#fff7e7;--helix-muted:#bccfcb}
+body .helix-header{background:#06181cf7;border-bottom:1px solid #274145;padding:0;position:relative;z-index:6}
+body .helix-header-inner{max-width:1344px;margin:auto;padding:0 40px;display:flex;align-items:center;gap:32px;min-height:76px;flex-wrap:nowrap}
+body .helix-brand{display:flex;align-items:center;gap:10px;font:700 27px/1 var(--helix-display);letter-spacing:.01em;color:var(--helix-ink);text-decoration:none;white-space:nowrap}
+.helix-brand b{color:var(--helix-gold);font-weight:700}
+body .helix-header .helix-portal{margin-left:auto;display:flex;align-items:stretch;gap:26px;padding:0;border:none;background:none;width:auto;flex:none;border-radius:0;align-self:stretch}
+body .helix-header .helix-portal a{display:flex;align-items:center;padding:0 3px;font:650 15px var(--helix-sans);border-radius:0;background:none;text-decoration:none;color:#c8d6d5;border:0;border-bottom:3px solid transparent}
+body .helix-header .helix-portal a:is(:hover,[aria-current]){border-color:var(--helix-gold);color:var(--helix-gold)}
+body .helix-header .play-link{display:inline-flex;gap:8px;align-items:center;padding:0 18px;min-height:39px;border-radius:8px;background:#ffbf54;color:#102020;font:750 14px var(--helix-sans);text-decoration:none}
+body .play-link:hover{filter:brightness(1.1)}
+body :focus-visible{outline:3px solid #80ebda;outline-offset:3px}
+@media(max-width:680px){
+body .helix-header-inner{padding:0 16px;gap:15px;min-height:62px}
+body .helix-brand{font-size:21px;gap:6px}
+body .helix-brand img{width:30px;height:30px}
+body .helix-header .helix-portal{gap:12px}
+body .helix-header .helix-portal a{font-size:14px}
+body .helix-header .play-link{font-size:0;gap:0;padding:0 11px;min-height:38px}
+}
+@media(max-width:425px){body .lab-header .helix-brand span{display:none}}
+@media(max-width:355px){body .helix-header-inner{padding:0 10px;gap:9px}body .helix-header .helix-portal{gap:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{transition:none!important;animation:none!important}}

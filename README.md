@@ -1,6 +1,6 @@
 # Wiki de Valle Helix
 
-Guía para jugadores de **Fósiles a Medianoche**. Abre index.html para consultar el índice y buscar dentro de los capítulos.
+Guía para jugadores de **Fósiles a Medianoche**. Abre [la guía de campo](index.html). Usa Ctrl K para buscar, filtra por tema y pulsa una ficha para leerla. Cada capítulo tiene un enlace propio. Escape vuelve a la lista y conserva el filtro. Los renders de diseño pueden diferir de la versión jugable.
 
 ## Empezar en Valle Helix
 
@@ -41,3 +41,5 @@ La prueba privada v95 incluye el huevo fosilizado, la reconstrucción del Coahui
 [Atlas y galería](https://github.com/JosephAntonyDev/Atlas_ValleHelix) · [Experiencia en Roblox](https://www.roblox.com/games/107399698941029)
 
 Barlow Condensed, de Jeremy Tribby, se incluye con su licencia OFL-1.1. Los renders y la marca pertenecen al proyecto.
+
+[Resultados de Lighthouse en móvil y escritorio](AUDITORIA.md)
