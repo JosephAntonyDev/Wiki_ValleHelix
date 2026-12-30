@@ -1,16 +1,18 @@
-# Lighthouse · Wiki Valle Helix
+# Rendimiento y accesibilidad · Wiki de Valle Helix
 
-Se midió la portada en Chrome local con Lighthouse 13.9.1, con los perfiles de móvil y escritorio y una ejecución por versión y perfil. La referencia corresponde al commit 6a43391. Las cifras pueden variar según la máquina y el alojamiento.
+Lighthouse 13.9.1 en Chrome local, 29 de diciembre de 2026, una ejecución por perfil. Las cifras cambian con la máquina y con el alojamiento.
 
-| Perfil | Versión | Rendimiento | Accesibilidad | Buenas prácticas | SEO | LCP | TBT | CLS |
+| Página | Perfil | Rendimiento | Accesibilidad | Buenas prácticas | SEO | LCP | TBT | CLS |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Móvil | 6a43391 | 100 | 100 | 96 | 91 | 1.73 s | 0 ms | 0.001 |
-| Móvil | Actual | 98 | 100 | 100 | 100 | 2.33 s | 0 ms | 0.002 |
-| Escritorio | 6a43391 | 100 | 100 | 96 | 91 | 0.40 s | 0 ms | 0.001 |
-| Escritorio | Actual | 100 | 100 | 100 | 100 | 0.73 s | 0 ms | 0.002 |
+| Portada | Móvil | 100 | 100 | 100 | 100 | 1.6 s | 10 ms | 0 |
+| Portada | Escritorio | 100 | 100 | 100 | 100 | 0.4 s | 0 ms | 0 |
+| Laboratorio | Móvil | 99 | 100 | 100 | 100 | | | |
+| Laboratorio | Escritorio | 100 | 100 | 100 | 100 | | | |
+| Mapa | Móvil | 99 | 100 | 100 | 100 | | | |
+| Mapa | Escritorio | 100 | 100 | 100 | 100 | | | 0.02 |
 
-Las cuatro puntuaciones van de 0 a 100. LCP mide cuándo aparece el elemento principal, TBT el tiempo de bloqueo y CLS los desplazamientos inesperados de la página. En las tres métricas finales, menos es mejor.
+Las cuatro puntuaciones van de 0 a 100. LCP mide cuándo aparece el elemento principal, TBT el tiempo de bloqueo y CLS los saltos de la página; en las tres, menos es mejor.
 
-Se añadió una portada móvil, una descripción para buscadores y un icono de pestaña. Se probaron la búsqueda, los filtros, las fichas, los enlaces directos y el cierre con Escape.
+Se abrieron las 15 páginas a 1440 y 390 px, de día y de noche, y a 320, 768 y 1024 px: 105 casos sin errores de consola, desbordes, imágenes rotas ni avisos de axe. También se comprobaron todos los enlaces y anclas, el buscador y las direcciones de la web anterior.
 
-Se revisó el ancho de la página a 320, 390, 768, 1366 y 1440 px. La evaluación automática de accesibilidad tiene cobertura parcial. Queda por contrastar la experiencia en dispositivos físicos y con la latencia del alojamiento final.
+La comprobación automática no cubre toda la accesibilidad. Falta probar en teléfonos reales, con lector de pantalla y con la latencia del alojamiento final.

@@ -1,45 +1,40 @@
 # Wiki de Valle Helix
 
-Guía para jugadores de **Fósiles a Medianoche**. Abre [la guía de campo](index.html). Usa Ctrl K para buscar, filtra por tema y pulsa una ficha para leerla. Cada capítulo tiene un enlace propio. Escape vuelve a la lista y conserva el filtro. Los renders de diseño pueden diferir de la versión jugable.
+Guía para jugadores de **Fósiles a Medianoche: Valle Helix**, un juego de Roblox en desarrollo. Está en prueba privada y todavía no se puede entrar.
 
-## Empezar en Valle Helix
+Abre [index.html](index.html) en un navegador. No necesita instalación ni servidor.
 
-En el directorio de una torre, elige una parcela libre. Usa el rover del garaje para llegar a ella. El kit inicial incluye 300 CR y materiales. Completa las ocho lecciones de construcción, análisis, filtrado y mezclas.
+## Qué hay
 
-## Construcción y créditos
+- **13 guías:** primeros pasos, primera noche, controles, dinosaurios, laboratorio, materiales, excavaciones, cuevas, búnker, vehículos y novedades.
+- **Mapa del valle:** arrastra para moverte y usa la rueda con `Ctrl`, dos dedos o los botones para acercar. Se filtra por tipo de lugar.
+- **Buscador:** `Ctrl K` o `/`. No distingue tildes y entiende preguntas como «cómo consigo aleación».
+- **Modo día y noche:** la luna de arriba. La web recuerda tu elección y la comparte con el Atlas cuando las dos están en el mismo dominio.
 
-El Analizador M-0 produce 30 CR por minuto mientras juegas. Cobra sus pagos y recorre las tres paradas de suministros hasta tu muelle. El primer piso se amplía de 48 × 40 a 72 × 40 y luego a 96 × 64 studs. Mover una máquina es gratis.
+## Cómo editarla
 
-## Primera noche
+Los `.html`, `estilo.css` y `buscador.js` se generan. Edita `contenido/` y ejecuta:
 
-Recoge y procesa los fragmentos de la excavación E-17, prepara el medio L-1 y carga la Cámara C-1 y la Reserva E-1. Inicia el ensayo voluntario desde la cámara. Dura 90 segundos y requiere al menos 80 de energía. Usa el señuelo acústico para atraer al raptor hacia la contención.
+```
+node scripts/build.mjs
+```
 
-## Excavación y Libro de campo
+| Archivo | Contenido |
+|---|---|
+| `contenido/paginas.mjs` | Texto de las guías |
+| `contenido/lugares.mjs` | Lugares del mapa, con sus coordenadas del juego |
+| `contenido/laboratorios.json` | Las 20 parcelas |
+| `contenido/piezas.mjs` | Teclas, costes, avisos, tablas y fotos |
+| `contenido/marca.css` | Colores, letras y botones. Es la misma hoja en la Wiki, el Atlas y el Laboratorio |
+| `contenido/wiki.css` | Diseño propio de la Wiki |
+| `wiki.js`, `mapa.js` | Tema, buscador, menú y mapa. Se editan directamente |
 
-Con las lecciones y la primera noche completas, abre Misiones → Excavar y recoge el kit gratuito en el Tajo del Alto. Limpia tres capas en cada punto. Alto 01–06 garantiza cuerno, costilla, vértebra, cráneo, pelvis y extremidad. El Libro de campo registra los hallazgos y Misiones guía a la pieza pendiente.
+`assets/img` y `assets/marca` son las imágenes y letras en uso. `assets/field` y `assets/previews` conservan los renders de la web anterior.
 
-## Acceso al búnker
+El [Atlas](https://github.com/JosephAntonyDev/Atlas_ValleHelix) recorre el mismo valle con fotos. Los enlaces entre ambas webs son relativos: las dos carpetas deben estar una junto a la otra.
 
-Tras completar las lecciones, la primera noche y una ampliación del laboratorio, construye Sótano técnico S-1 y después Ramal T-1. Usa la lanzadera del puesto y enciende las luces del búnker. El tablero guía al Tajo del Alto, Cueva Cantera, Laguna Umbral y Aeródromo Helix. El regreso a T-1 o a la plaza es gratuito.
+## Licencias
 
-## Controles y recuperación
+Barlow Condensed, de Jeremy Tribby, se incluye con su [licencia OFL 1.1](assets/marca/BARLOW-OFL.txt). Helix Campo es un recorte renombrado de Source Sans Pro, de Adobe, con su [licencia OFL 1.1](assets/marca/HELIX-CAMPO-OFL.txt). Las imágenes y la marca pertenecen al proyecto. Roblox no participa en esta wiki ni la patrocina.
 
-En PC usa WASD para moverte, Shift para correr, Q para el impulso, Espacio para saltar y E para interactuar. M abre Mochila, N abre Misiones y L abre el Libro. En teléfono, usa los controles táctiles en horizontal. Si un rover se atasca, recupéralo desde Vehículos.
-
-## Reconstruir el Coahuilaceratops
-
-Reúne las seis piezas y pulsa Ir al recinto en Misiones. Usa Reconstruir en la consola del Alto. El huevo fosilizado es un hallazgo opcional.
-
-## Salud y alimentación
-
-En el Libro de campo, abre Dinosaurios y elige un grupo para consultar salud, saciedad y comportamiento. Da la ración carnívora al raptor en el comedero de C-1 y el forraje al Coahuilaceratops en el Recinto del Alto. Si la saciedad cae por debajo del 30 %, tienes cinco minutos de juego antes de que pierda salud. A partir del 50 % de saciedad empieza a recuperarse.
-
-## Prueba privada v95
-
-La prueba privada v95 incluye el huevo fosilizado, la reconstrucción del Coahuilaceratops, el cuidado de ambos ejemplares y las reacciones diurnas. El Libro permite filtrar por grupo y la Mochila distingue cada pieza por su silueta.
-
-[Atlas y galería](https://github.com/JosephAntonyDev/Atlas_ValleHelix) · [Experiencia en Roblox](https://www.roblox.com/games/107399698941029)
-
-Barlow Condensed, de Jeremy Tribby, se incluye con su licencia OFL-1.1. Los renders y la marca pertenecen al proyecto.
-
-[Resultados de Lighthouse en móvil y escritorio](AUDITORIA.md)
+[Mediciones de rendimiento y accesibilidad](AUDITORIA.md)
